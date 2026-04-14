@@ -117,3 +117,7 @@ Mobile responsive version
 
 License
 This project is for academic and educational purposes.
+=======
+# pneumonia-detection-system
+AI-powered web application for detecting pneumonia from chest X-ray images using deep learning.
+>>>>>>> bc7ad65f86961d773191d114486b61b0852ecad0
