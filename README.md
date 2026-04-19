@@ -117,3 +117,5 @@ Mobile responsive version
 License
 This project is for academic and educational purposes.
 AI-powered web application for detecting pneumonia from chest X-ray images using deep learning.
+
+![Python](https://img.shields.io/badge/Python-Pandas-blue)
